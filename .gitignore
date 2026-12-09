@@ -1,0 +1,25 @@
+
+# Ignore everything at the repository root by default
+/*
+
+# Include only the TP4 project files
+!/README.md
+!/.gitignore
+!/captures/
+!/client-ws/
+!/enset-bdcc-ws/
+
+# IntelliJ IDEA
+**/.idea/
+**/*.iml
+**/out/
+
+# Maven generated files
+**/target/
+
+# Visual Studio Code
+**/.vscode/
+
+# Operating system files
+**/.DS_Store
+**/Thumbs.db
